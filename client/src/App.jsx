@@ -42,7 +42,7 @@ function App() {
   function fetchWeather(city) {
     setLoading(true);
     setError(null);
-    fetch(`/weather?city=${encodeURIComponent(city || "Abuja")}`)
+    fetch(`/api/weather?city=${encodeURIComponent(city || "Abuja")}`)
       .then((res) => res.json())
       .then((json) => {
         if (json.error) {
